@@ -12,23 +12,33 @@
 
 #include "libft.h"
 
-void	*ft_memset(void *ptr, int x, size_t n)
+void	*ft_memset(void *s, int c, size_t n)
 {
-	int	i;
+	size_t			i;
+	unsigned char	*ptr;
 
 	i = 0;
+	ptr = s;
 	while (i < n)
 	{
-		ptr[i] = x;
+		ptr[i] = c;
 		i++;
 	}
+	return (s);
 }
 
 int	main(void)
 {
+	size_t	i;
 	char	numbers[5];
 
-	ft_memset(numbers, 0, 5);
-	printf("%s", numbers);
+	i = 0;
+	ft_memset(numbers, 0xFF, sizeof(numbers));
+	while (i < sizeof(numbers) / sizeof(numbers[0]))
+	{
+		printf("%08x ", numbers[i]);
+		i++;
+	}
+	printf("\n");
 	return (0);
 }
