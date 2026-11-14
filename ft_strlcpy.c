@@ -17,13 +17,29 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t dsize)
 	size_t	src_len;
 	size_t	i;
 
-	src_len = sizeof(src);
+	src_len = ft_strlen(src);
 	i = 0;
-	while (i < dsize)
+	if (dsize > 0)
 	{
-		dst[i] = src[i];
-		i++;
+		while (i < dsize - 1 && src[i])
+		{
+			dst[i] = src[i];
+			i++;
+		}
+		dst[i] = '\0';
 	}
-	dst[i] = '\0';
 	return (src_len);
+}
+
+int	main(void)
+{
+	char dst[5];
+
+	ft_strlcpy(dst, "abc", 5);
+	// ft_strlcpy(dst, "abcd", 5);
+	// ft_strlcpy(dst, "abcdefgh", 5);
+	// ft_strlcpy(dst, "abc", 1);
+	// ft_strlcpy(dst, "abc", 0); 
+	printf("%s\n", dst);
+	return (0);
 }
