@@ -14,24 +14,41 @@
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
-	size_t	i;
-	unsigned char *ptr_dest;
-	const unsigned char *ptr_src;
-	unsigned char temp;
+	unsigned char		*dest_ptr;
+	const unsigned char *src_ptr;
+	size_t				i;
 
-	i = 0;
-	ptr_dest = dest;
-	ptr_src = src;
-	while (i < n)
+	dest_ptr = dest;
+	src_ptr = src;
+	if (dest_ptr < src_ptr)
 	{
-		temp[i] = ptr_src[i];
-		i++;
+		i = 0;
+		while (i < n)
+		{
+			dest_ptr[i] = src_ptr[i];
+			i++;
+		}
 	}
-	i = 0;
-	while (i < n)
+	if (dest_ptr > src_ptr)
 	{
-		ptr_dest[i] = temp[i];
-		i++;
+		i = n;
+		while (i > 0)
+		{
+			i--;
+			dest_ptr[i] = src_ptr[i];
+		}
 	}
 	return (dest);
+}
+
+int	main(void)
+{
+	char	buf[] = "ABCDEF";
+
+	// ft_memmove(dest, src, n) this is only for test visualization
+
+	ft_memmove(buf + 2, buf, 4);
+	// ft_memmove(buf, buf, 6);
+	// ft_memmove(buf, buf + 1, 0);
+	printf("%s\n", buf);
 }
