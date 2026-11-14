@@ -35,7 +35,8 @@ int	main(void)
 {
 	char dst[5];
 
-	ft_strlcpy(dst, "abc", 5);
+	// ft_strlcpy(dst, "abc", 5);
+	ft_strlcpy(dst, NULL, 5);
 	// ft_strlcpy(dst, "abcd", 5);
 	// ft_strlcpy(dst, "abcdefgh", 5);
 	// ft_strlcpy(dst, "abc", 1);
