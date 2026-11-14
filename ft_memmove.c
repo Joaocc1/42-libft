@@ -41,14 +41,14 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	return (dest);
 }
 
-int	main(void)
-{
-	char	buf[] = "ABCDEF";
-
-	// ft_memmove(dest, src, n) this is only for test visualization
-
-	ft_memmove(buf + 2, buf, 4);
-	// ft_memmove(buf, buf, 6);
-	// ft_memmove(buf, buf + 1, 0);
-	printf("%s\n", buf);
-}
+// int	main(void)
+// {
+// 	char	buf[] = "ABCDEF";
+//
+// 	// ft_memmove(dest, src, n) this is only for test visualization
+//
+// 	ft_memmove(buf + 2, buf, 4);
+// 	// ft_memmove(buf, buf, 6);
+// 	// ft_memmove(buf, buf + 1, 0);
+// 	printf("%s\n", buf);
+// }
