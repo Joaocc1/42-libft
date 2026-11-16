@@ -6,16 +6,16 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 15:56:48 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/12 18:47:58 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:34:48 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
-{
+	{
 	unsigned char		*dest_ptr;
-	const unsigned char *src_ptr;
+	const unsigned char	*src_ptr;
 	size_t				i;
 
 	dest_ptr = dest;
@@ -41,14 +41,12 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	return (dest);
 }
 
-// int	main(void)
-// {
-// 	char	buf[] = "ABCDEF";
+//int	main(void)
+//{
+//	char	buf[] = "ABCDEF";
 //
-// 	// ft_memmove(dest, src, n) this is only for test visualization
-//
-// 	ft_memmove(buf + 2, buf, 4);
-// 	// ft_memmove(buf, buf, 6);
-// 	// ft_memmove(buf, buf + 1, 0);
-// 	printf("%s\n", buf);
-// }
+//	ft_memmove(buf + 2, buf, 4);
+//	// ft_memmove(buf, buf, 6);
+//	// ft_memmove(buf, buf + 1, 0);
+//	printf("%s\n", buf);
+//}

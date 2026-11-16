@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 14:39:42 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/10/29 17:28:12 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/16 16:34:54 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,18 +27,18 @@ void	*ft_memset(void *s, int c, size_t n)
 	return (s);
 }
 
-int	main(void)
-{
-	size_t	i;
-	char	numbers[5];
+// int	main(void)
+// {
+// 	size_t	i;
+// 	char	numbers[5];
 
-	i = 0;
-	ft_memset(numbers, 0xFF, sizeof(numbers));
-	while (i < sizeof(numbers) / sizeof(numbers[0]))
-	{
-		printf("%08x ", numbers[i]);
-		i++;
-	}
-	printf("\n");
-	return (0);
-}
+// 	i = 0;
+// 	ft_memset(numbers, 0xFF, sizeof(numbers));
+// 	while (i < sizeof(numbers) / sizeof(numbers[0]))
+// 	{
+// 		printf("%08x ", numbers[i]);
+// 		i++;
+// 	}
+// 	printf("\n");
+// 	return (0);
+// }

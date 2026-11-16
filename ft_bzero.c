@@ -1,3 +1,14 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_bzero.c                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/16 16:33:03 by jpires-c          #+#    #+#             */
+/*   Updated: 2026/11/16 16:35:11 by jpires-c         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "libft.h"
 
@@ -15,18 +26,18 @@ void	ft_bzero(void *s, size_t n)
 	}
 }
 
-int	main(void)
-{
-	size_t	i;
-	char	numbers[5];
+// int	main(void)
+// {
+// 	size_t	i;
+// 	char	numbers[5];
 
-	i = 0;
-	ft_bzero(numbers, sizeof(numbers));
-	while (i < sizeof(numbers) / sizeof(numbers[0]))
-	{
-		printf("%d", numbers[i]);
-		i++;
-	}
-	printf("\n");
-	return (0);
-}
+// 	i = 0;
+// 	ft_bzero(numbers, sizeof(numbers));
+// 	while (i < sizeof(numbers) / sizeof(numbers[0]))
+// 	{
+// 		printf("%d", numbers[i]);
+// 		i++;
+// 	}
+// 	printf("\n");
+// 	return (0);
+// }
