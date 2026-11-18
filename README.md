@@ -13,3 +13,6 @@ I'm not accounting for NULL since it's not part of the original memmove function
 `strlcpy` copies a string from `src` to `dest` without going past the size of `dest`
 We first find the length of src since that will be needed as a return value.
 Then determine that `dsize` is not 0 and from there we loop through the string to copy it. Very important to use -1 so that it writes until right before the null terminator
+
+## ft_strlcat
+`strlcat` appends a string `src` to `dst`
