@@ -34,6 +34,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	new_str	= malloc(ft_strtrimlen(s1, set));
 	i = 0;
 	n = 0;
+	if (!new_str) return (NULL);
 	while (s1[i])
 	{
 		j = 0;
