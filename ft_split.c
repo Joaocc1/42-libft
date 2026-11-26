@@ -23,48 +23,73 @@ static int	ft_count_strs(char const *s, char c)
 	return (str_counter);
 }
 
-static int	ft_arrlen(char const *s, char c)
+static char	*ft_makestr(const char *s, int index, int size)
 {
-	int	i;
-	int	len;
-	int	strs;
+	char *str;
+	char *ptr;
+
+	ptr = (char *)(s + index);
+	str = malloc(size * sizeof(char *));
+	if (!str)
+		return (NULL);
+	ft_strlcpy(str, ptr, size);
+	return (str);
+}
+
+static void	ft_fillarr(char const *s, char **arr, char c)
+{
+	int		i;
+	int		j;
+	int		str_start;
 
 	i = 0;
-	strs = ft_count_strs(s, c);
+	j = 0;
+	str_start = -1;
 	while (s[i])
 	{
-		if (s[i] != c)
-			len++;
-		i++;
+		while (s[i] && s[i] != c)
+		{
+			if (str_start == -1)
+				str_start = i;
+			i++;
+		}
+		if (str_start != -1)
+		{
+			// i--;
+			arr[j] = ft_makestr(s, str_start, (i + 1) - str_start); 
+			j++;
+			str_start = -1;
+		}
+		if (s[i])
+			i++;
 	}
-	return (len + strs);
 }
 
 char		**ft_split(char const *s, char c)
 {
 	char	**arr;
-	int		i;
-	int		flag;
-	int		strs_count;
 
-	strs_count = ft_count_strs(s);
-	arr = malloc(strs_count * sizeof(char *));
+	arr = malloc(ft_count_strs(s, c) * sizeof(char *));
 	if(!arr)
 		return (NULL);
-	i = 0;
-	flag = 0;
-	while (i < strs_count)
-		arr[i++] = ft
+	else
+		ft_fillarr(s, arr, c);
 	return (arr);
 }
 
 // <----------- test -------------------->
 int	main(void)
 {
-	char	*string = "Blueberries--Apples----Bananas-----Oranges------";
+	char	*string = "-Blueberries-Apples----Bananas-----Oranges------";
 	// char	*string2 = "|Apples|Bananas|Oranges|";
 	char	del		= '-';
+	char	**arr;
 	
-	printf("%d\n", ft_count_strs(string, del));
+	arr = ft_split(string, del);
+	for (int i = 0; i < ft_count_strs(string, del); i++)
+	{
+		printf("%s\n", arr[i]);
+	}
+	free (arr);
 	return (0);
 }
