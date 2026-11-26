@@ -1,71 +1,70 @@
 #include "libft.h"
 
-static int	ft_nstrs(char const *s, char c)
+static int	ft_count_strs(char const *s, char c)
 {
 	int	i;
-	int	nstrs;
+	int	str_counter;
+	int	flag;
 
 	i = 0;
-	nstrs = 0;
+	str_counter = 0;
+	flag = 0;
+	while (s[i])
+	{
+		if (s[i] != c && flag == 0)
+		{
+			str_counter++;
+			flag = 1;
+		}
+		if (s[i] == c && flag == 1)
+			flag = 0;
+		i++;
+	}
+	return (str_counter);
+}
+
+static int	ft_arrlen(char const *s, char c)
+{
+	int	i;
+	int	len;
+	int	strs;
+
+	i = 0;
+	strs = ft_count_strs(s, c);
 	while (s[i])
 	{
 		if (s[i] != c)
-			i++;
-		if (s[i] == c || s[i + 1] == '\0')
-		{
-			nstrs++;
-			if (s[i + 1] != '\0')
-			{
-				while (s[i] == c)
-					i++;
-			}
-		}
+			len++;
+		i++;
 	}
-	return (nstrs);
+	return (len + strs);
 }
 
-// static int	ft_arrlen(char const *s, char c)
-// {
-// 	int	i;
-// 	int	len;
-// 	int	nstrs;
-//
-// 	i = 0;
-// 	nstrs = ft_nstrs(s, c);
-// 	while (s[i])
-// 	{
-// 		if (s[i] != c)
-// 			len++;
-// 		i++;
-// 	}
-// 	return (len + nstrs);
-// }
+char		**ft_split(char const *s, char c)
+{
+	char	**arr;
+	int		i;
+	int		flag;
+	int		strs_count;
 
-// char		**ft_split(char const *s, char c)
-// {
-// 	char	**arr;
-// 	int		arr_len;
-// 	int		i;
-//
-// 	arr_len = ft_arrlen(s, c);
-// 	arr = malloc(arr_len);
-// 	if(!arr)
-// 		return (NULL);
-// 	i = 0;
-// 	while (s[i])
-// 	{
-//
-// 	}
-// 	return (arr);
-// }
+	strs_count = ft_count_strs(s);
+	arr = malloc(strs_count * sizeof(char *));
+	if(!arr)
+		return (NULL);
+	i = 0;
+	flag = 0;
+	while (i < strs_count)
+		arr[i++] = ft
+	return (arr);
+}
 
 // <----------- test -------------------->
 int	main(void)
 {
-	char	*string = "Apples----Bananas-----Oranges";
+	char	*string = "Blueberries--Apples----Bananas-----Oranges------";
 	// char	*string2 = "|Apples|Bananas|Oranges|";
 	char	del		= '-';
 	
-	printf("%d\n", ft_nstrs(string, del));
+	printf("%d\n", ft_count_strs(string, del));
 	return (0);
 }

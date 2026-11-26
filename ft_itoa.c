@@ -70,5 +70,8 @@ int	main(void)
 	// nb = -42;
 	alphabet = ft_itoa(nb);
 	printf("%s\n", alphabet);
+
+	// FREE always
+	free(alphabet);
 	return (0);
 }
