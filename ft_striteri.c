@@ -10,4 +10,35 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-void	ft_striteri(char *s, void (*f)(unsigned int, char*));
+#include "libft.h"
+
+void	ft_to_upper(unsigned int index, char *c)
+{
+	(void)index;
+
+	if (*c >= 'a' && *c <= 'z')
+		*c = *c - 32;
+}
+
+void	ft_striteri(char *s, void (*f)(unsigned int, char*))
+{
+	unsigned int	 i;
+
+	i = 0;
+	while (s[i])
+	{
+		f(i, &s[i]);
+		i++;
+	}
+}
+
+// <---------- test ------------->
+
+int	main(void)
+{
+	char	str[] = "hello world!";
+
+	ft_striteri(str, ft_to_upper);
+	printf("%s\n", str);
+	return (0);
+}
