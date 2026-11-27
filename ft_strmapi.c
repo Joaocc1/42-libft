@@ -10,4 +10,47 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-char	*ft_strmapi(char const *s, char (*f)(unsigned int, char));
+#include "libft.h"
+
+char	ft_to_upper(unsigned int index, char c)
+{
+	(void)	index;
+
+	if (c >= 'a' && c <= 'z')
+		return (c - 32);
+	else
+		return (c);
+}
+
+char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
+{
+	char *new_str;
+	int	 strlen;
+	int	 i;
+
+	strlen = ft_strlen(s);
+	new_str = malloc(strlen * sizeof(char *) + 1);
+	if (!new_str)
+		return (NULL);
+	while (s[i])
+	{
+		new_str[i] = f(i, s[i]);
+		i++;
+	}
+	new_str[i] = '\0';
+	return (new_str);
+}
+
+// <---------- test ------------->
+
+int	main(void)
+{
+	char	*str = "hello world!";
+	char	*strmapped;
+
+	strmapped = ft_strmapi(str, ft_to_upper);
+	printf("%s\n%s\n", str, strmapped);
+	// FREE memory
+	free(strmapped);
+	return (0);
+}
