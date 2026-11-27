@@ -31,4 +31,9 @@ void	*ft_memcpy(void *dest, const void *src, size_t n);
 // ---- strings -----------------
 size_t	ft_strlcpy(char *dst, const char *src, size_t dsize);
 
+// ---- write -------------------
+void	ft_putchar_fd(char c, int fd);
+void	ft_putstr_fd(char *s, int fd);
+
+
 #endif
