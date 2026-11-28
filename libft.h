@@ -23,6 +23,11 @@ typedef struct s_list
 	struct	s_list *next;
 } t_list;
 
+// ---- lists -------------------
+t_list	*ft_lstnew(void *content);
+void ft_lstadd_front(t_list **lst, t_list *new);
+
+// ---- conditionals ------------
 int		ft_isalpha(int c);
 int		ft_isdigit(int c);
 int		ft_isalnum(int c);
