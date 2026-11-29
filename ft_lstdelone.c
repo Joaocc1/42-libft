@@ -8,11 +8,11 @@ void ft_lstdelone(t_list *lst, void (*del)(void*))
 	free(lst);
 }
 
-static void	ft_delcontent(void *content)
-{
-	printf("Content cleared: %zu\n", (size_t)content);
-}
-
+// static void	ft_delcontent(void *content)
+// {
+// 	printf("Content cleared: %zu\n", (size_t)content);
+// }
+//
 // int	main(void)
 // {
 // 	t_list *head;
