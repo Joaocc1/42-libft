@@ -13,36 +13,36 @@ void ft_lstadd_back(t_list **lst, t_list *new)
 	}
 }
 
-int	main(void)
-{
-	t_list *head;
-	t_list *node_one;
-	t_list *node_two;
-	t_list *node_three;
-	size_t one;
-	size_t two;
-	size_t three;
-	t_list *tmp;
-
-	head = NULL;
-	one = 1;
-	two = 2;
-	three = 3;
-	node_one = ft_lstnew((void *)one);
-	node_two = ft_lstnew((void *)two);
-	node_three = ft_lstnew((void *)three);
-	ft_lstadd_back(&head, node_one);
-	ft_lstadd_back(&head, node_two);
-	ft_lstadd_back(&head, node_three);
-	tmp = head;
-	while (tmp)
-	{
-		printf("%zu\n", (size_t)tmp->content);
-		tmp = tmp->next;
-	}
-	// FREE memory
-	free(node_one);
-	free(node_two);
-	free(node_three);
-	return (0);
-}
+// int	main(void)
+// {
+// 	t_list *head;
+// 	t_list *node_one;
+// 	t_list *node_two;
+// 	t_list *node_three;
+// 	size_t one;
+// 	size_t two;
+// 	size_t three;
+// 	t_list *tmp;
+//
+// 	head = NULL;
+// 	one = 1;
+// 	two = 2;
+// 	three = 3;
+// 	node_one = ft_lstnew((void *)one);
+// 	node_two = ft_lstnew((void *)two);
+// 	node_three = ft_lstnew((void *)three);
+// 	ft_lstadd_back(&head, node_one);
+// 	ft_lstadd_back(&head, node_two);
+// 	ft_lstadd_back(&head, node_three);
+// 	tmp = head;
+// 	while (tmp)
+// 	{
+// 		printf("%zu\n", (size_t)tmp->content);
+// 		tmp = tmp->next;
+// 	}
+// 	// FREE memory
+// 	free(node_one);
+// 	free(node_two);
+// 	free(node_three);
+// 	return (0);
+// }
