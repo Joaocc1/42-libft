@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-void	ft_to_upper(unsigned int index, char *c)
+static void	ft_to_upper(unsigned int index, char *c)
 {
 	(void)index;
 
@@ -20,7 +20,7 @@ void	ft_to_upper(unsigned int index, char *c)
 		*c = *c - 32;
 }
 
-void	ft_striteri(char *s, void (*f)(unsigned int, char*))
+void		ft_striteri(char *s, void (*f)(unsigned int, char*))
 {
 	unsigned int	 i;
 

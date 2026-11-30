@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-char	ft_to_upper(unsigned int index, char c)
+static char	ft_to_upper(unsigned int index, char c)
 {
 	(void)	index;
 
@@ -22,7 +22,7 @@ char	ft_to_upper(unsigned int index, char c)
 		return (c);
 }
 
-char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
+char		*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
 	char *new_str;
 	int	 strlen;
