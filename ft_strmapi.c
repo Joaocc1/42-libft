@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:09:54 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/25 19:13:45 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 17:43:04 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,19 +14,18 @@
 
 static char	ft_to_upper(unsigned int index, char c)
 {
-	(void)	index;
-
+	(void) index;
 	if (c >= 'a' && c <= 'z')
 		return (c - 32);
 	else
 		return (c);
 }
 
-char		*ft_strmapi(char const *s, char (*f)(unsigned int, char))
+char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	char *new_str;
-	int	 strlen;
-	int	 i;
+	char	*new_str;
+	int		strlen;
+	int		i;
 
 	strlen = ft_strlen(s);
 	new_str = malloc(strlen * sizeof(char *) + 1);
@@ -43,14 +42,14 @@ char		*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 
 // <---------- test ------------->
 
-int	main(void)
-{
-	char	*str = "hello world!";
-	char	*strmapped;
+// int	main(void)
+// {
+// 	char	*str = "hello world!";
+// 	char	*strmapped;
 
-	strmapped = ft_strmapi(str, ft_to_upper);
-	printf("%s\n%s\n", str, strmapped);
-	// FREE memory
-	free(strmapped);
-	return (0);
-}
+// 	strmapped = ft_strmapi(str, ft_to_upper);
+// 	printf("%s\n%s\n", str, strmapped);
+// 	// FREE memory
+// 	free(strmapped);
+// 	return (0);
+// }

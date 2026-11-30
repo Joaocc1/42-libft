@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 18:55:22 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/12 18:55:23 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 17:11:33 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,27 +40,27 @@ int	ft_atoi(const char *nptr)
 
 // </----------- test ----------/>
 //
-#include <stdlib.h>
-#include <stdio.h>
+// #include <stdlib.h>
+// #include <stdio.h>
 
-int	main(void)
-{
-	printf("1: %d\n", ft_atoi("1"));						// return 1
-	printf("123: %d\n", ft_atoi("123"));					// return 123
-	printf("-1: %d\n", ft_atoi("-1"));						// return -1
-	printf("- 1: %d\n", ft_atoi("- 1"));					// return 0
-	printf("--1: %d\n", ft_atoi("--1"));					// return 0
-	printf("+-1: %d\n", ft_atoi("+-1"));					// return 0
-	printf("-+1: %d\n", ft_atoi("-+1"));					// return 0
-	printf("+1: %d\n", ft_atoi("+1"));						// return 1
-	printf("+ 1: %d\n", ft_atoi("+ 1"));					// return 0
-	printf("+ -1: %d\n", ft_atoi("+ -1"));					// return 0
-	printf("54fgd45fgdf: %d\n", ft_atoi("54fgd45fgdf"));	// return 54
-	printf("fgd45fgdf: %d\n", ft_atoi("fgd45fgdf"));		// return 0
-	printf("   42: %d\n", ft_atoi("   42"));				// return 42
-	printf("42,99: %d\n", ft_atoi("42,99"));				// return 42
-	printf("42.99: %d\n", ft_atoi("42.99"));				// return 42
-	printf("0042: %d\n", ft_atoi("0042"));					// return 42
+// int	main(void)
+// {
+// 	printf("1: %d\n", ft_atoi("1"));						// return 1
+// 	printf("123: %d\n", ft_atoi("123"));					// return 123
+// 	printf("-1: %d\n", ft_atoi("-1"));						// return -1
+// 	printf("- 1: %d\n", ft_atoi("- 1"));					// return 0
+// 	printf("--1: %d\n", ft_atoi("--1"));					// return 0
+// 	printf("+-1: %d\n", ft_atoi("+-1"));					// return 0
+// 	printf("-+1: %d\n", ft_atoi("-+1"));					// return 0
+// 	printf("+1: %d\n", ft_atoi("+1"));						// return 1
+// 	printf("+ 1: %d\n", ft_atoi("+ 1"));					// return 0
+// 	printf("+ -1: %d\n", ft_atoi("+ -1"));					// return 0
+// 	printf("54fgd45fgdf: %d\n", ft_atoi("54fgd45fgdf"));	// return 54
+// 	printf("fgd45fgdf: %d\n", ft_atoi("fgd45fgdf"));		// return 0
+// 	printf("   42: %d\n", ft_atoi("   42"));				// return 42
+// 	printf("42,99: %d\n", ft_atoi("42,99"));				// return 42
+// 	printf("42.99: %d\n", ft_atoi("42.99"));				// return 42
+// 	printf("0042: %d\n", ft_atoi("0042"));					// return 42
 
-	return (0);
-}
+// 	return (0);
+// }

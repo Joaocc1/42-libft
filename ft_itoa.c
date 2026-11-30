@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:08:50 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/25 21:39:51 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 17:11:56 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,17 +61,17 @@ char	*ft_itoa(int n)
 
 // <------------- test ------------>
 
-int	main(void)
-{
-	int		nb;
-	char	*alphabet;
+// int	main(void)
+// {
+// 	int		nb;
+// 	char	*alphabet;
 
-	nb = -2147483648;
-	// nb = -42;
-	alphabet = ft_itoa(nb);
-	printf("%s\n", alphabet);
+// 	nb = -2147483648;
+// 	// nb = -42;
+// 	alphabet = ft_itoa(nb);
+// 	printf("%s\n", alphabet);
 
-	// FREE always
-	free(alphabet);
-	return (0);
-}
+// 	// FREE always
+// 	free(alphabet);
+// 	return (0);
+// }

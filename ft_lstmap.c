@@ -1,10 +1,22 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_lstmap.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/30 17:29:05 by jpires-c          #+#    #+#             */
+/*   Updated: 2026/11/30 17:32:21 by jpires-c         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
-t_list *ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
+t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
-	t_list *map_head;
-	t_list *map_node;
-	void   *tmp;
+	t_list	*map_head;
+	t_list	*map_node;
+	void	*tmp;
 
 	map_head = NULL;
 	while (lst)
@@ -33,43 +45,43 @@ static void	ft_delcontent(void *content)
 	printf("Content cleared: %zu\n", (size_t)content);
 }
 
-int	main(void)
-{
-	t_list *head;
-	t_list *node_one;
-	t_list *node_two;
-	t_list *node_three;
-	t_list *newlst;
-	t_list *tmp;
-	size_t one;
-	size_t two;
-	size_t three;
+// int	main(void)
+// {
+// 	t_list *head;
+// 	t_list *node_one;
+// 	t_list *node_two;
+// 	t_list *node_three;
+// 	t_list *newlst;
+// 	t_list *tmp;
+// 	size_t one;
+// 	size_t two;
+// 	size_t three;
 
-	head = NULL;
-	one = 1;
-	two = 2;
-	three = 3;
-	node_one = ft_lstnew((void *)one);
-	node_two = ft_lstnew((void *)two);
-	node_three = ft_lstnew((void *)three);
-	ft_lstadd_back(&head, node_one);
-	ft_lstadd_back(&head, node_two);
-	ft_lstadd_back(&head, node_three);
+// 	head = NULL;
+// 	one = 1;
+// 	two = 2;
+// 	three = 3;
+// 	node_one = ft_lstnew((void *)one);
+// 	node_two = ft_lstnew((void *)two);
+// 	node_three = ft_lstnew((void *)three);
+// 	ft_lstadd_back(&head, node_one);
+// 	ft_lstadd_back(&head, node_two);
+// 	ft_lstadd_back(&head, node_three);
 
-	newlst = ft_lstmap(head, ft_double, ft_delcontent);
-	
-	// Print new list
-	tmp = newlst;
-	while (tmp)
-	{
-		printf("%zu\n", (size_t)tmp->content);
-		tmp = tmp->next;
-	}
+// 	newlst = ft_lstmap(head, ft_double, ft_delcontent);
 
-	// FREE memory
-	ft_lstclear(&newlst, ft_delcontent);
-	free(node_one);
-	free(node_two);
-	free(node_three);
-	return (0);
-}
+// 	// Print new list
+// 	tmp = newlst;
+// 	while (tmp)
+// 	{
+// 		printf("%zu\n", (size_t)tmp->content);
+// 		tmp = tmp->next;
+// 	}
+
+// 	// FREE memory
+// 	ft_lstclear(&newlst, ft_delcontent);
+// 	free(node_one);
+// 	free(node_two);
+// 	free(node_three);
+// 	return (0);
+// }

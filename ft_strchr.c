@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 18:54:04 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/16 17:35:32 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 17:17:10 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,7 @@ char	*ft_strchr(const char *s, int c)
 // 	printf("%s\n", ft_strchr("abc", 'a' + 256));        // expect abc
 // 	printf("%s\n", ft_strchr("abc", 'b' + 256));        // expect bc
 // 	printf("%s\n", ft_strchr("abc", 'c'));              // expect c
-// 	printf("%d\n", ft_strchr("abc", '\0' + 256) != NULL); // expect 1 (256 becomes 0, the terminator)
+// 	printf("%d\n", ft_strchr("abc", '\0' + 256) != NULL); // expect 1
 // 	printf("%p\n", ft_strchr("abc", 'z' + 256));        // expect (nil)
 // 	printf("%d\n", ft_strchr("", '\0') != NULL);          // expect 1
 

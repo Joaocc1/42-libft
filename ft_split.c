@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_split.c                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/30 17:29:59 by jpires-c          #+#    #+#             */
+/*   Updated: 2026/11/30 17:36:59 by jpires-c         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
 static int	ft_count_strs(char const *s, char c)
@@ -25,8 +37,8 @@ static int	ft_count_strs(char const *s, char c)
 
 static char	*ft_makestr(const char *s, int index, int size)
 {
-	char *str;
-	char *ptr;
+	char	*str;
+	char	*ptr;
 
 	ptr = (char *)(s + index);
 	str = malloc(size * sizeof(char *));
@@ -55,8 +67,7 @@ static void	ft_fillarr(char const *s, char **arr, char c)
 		}
 		if (str_start != -1)
 		{
-			// i--;
-			arr[j] = ft_makestr(s, str_start, (i + 1) - str_start); 
+			arr[j] = ft_makestr(s, str_start, (i + 1) - str_start);
 			j++;
 			str_start = -1;
 		}
@@ -65,12 +76,12 @@ static void	ft_fillarr(char const *s, char **arr, char c)
 	}
 }
 
-char		**ft_split(char const *s, char c)
+char	**ft_split(char const *s, char c)
 {
 	char	**arr;
 
 	arr = malloc(ft_count_strs(s, c) * sizeof(char *));
-	if(!arr)
+	if (!arr)
 		return (NULL);
 	else
 		ft_fillarr(s, arr, c);
@@ -78,18 +89,18 @@ char		**ft_split(char const *s, char c)
 }
 
 // <----------- test -------------------->
-int	main(void)
-{
-	char	*string = "-Blueberries-Apples----Bananas-----Oranges------";
-	// char	*string2 = "|Apples|Bananas|Oranges|";
-	char	del		= '-';
-	char	**arr;
-	
-	arr = ft_split(string, del);
-	for (int i = 0; i < ft_count_strs(string, del); i++)
-	{
-		printf("%s\n", arr[i]);
-	}
-	free (arr);
-	return (0);
-}
+// int	main(void)
+// {
+// 	char	*string = "-Blueberries-Apples----Bananas-----Oranges------";
+// 	// char	*string2 = "|Apples|Bananas|Oranges|";
+// 	char	del		= '-';
+// 	char	**arr;
+
+// 	arr = ft_split(string, del);
+// 	for (int i = 0; i < ft_count_strs(string, del); i++)
+// 	{
+// 		printf("%s\n", arr[i]);
+// 	}
+// 	free (arr);
+// 	return (0);
+// }

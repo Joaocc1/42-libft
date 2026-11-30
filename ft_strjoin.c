@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strjoin.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/30 17:21:32 by jpires-c          #+#    #+#             */
+/*   Updated: 2026/11/30 17:21:34 by jpires-c         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
 char	*ft_strjoin(const char *s1, const char *s2)
@@ -26,13 +38,13 @@ char	*ft_strjoin(const char *s1, const char *s2)
 
 // <------------- test --------------->
 //
-int main(void)
-{
-	char	*str1 = "Hello ";
-	char	*str2 = "World";
-	char	*strjoined = ft_strjoin(str1, str2);
+// int main(void)
+// {
+// 	char	*str1 = "Hello ";
+// 	char	*str2 = "World";
+// 	char	*strjoined = ft_strjoin(str1, str2);
 
-	printf("%s\n", strjoined);
-	free(strjoined);
-	return (0);
-}
+// 	printf("%s\n", strjoined);
+// 	free(strjoined);
+// 	return (0);
+// }

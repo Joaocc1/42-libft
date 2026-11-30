@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strtrim.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/30 17:22:11 by jpires-c          #+#    #+#             */
+/*   Updated: 2026/11/30 17:26:15 by jpires-c         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
 static int	ft_strtrimlen(char const *s1, char const *set)
@@ -14,7 +26,7 @@ static int	ft_strtrimlen(char const *s1, char const *set)
 		while (set[j])
 		{
 			if (s1[i] == set[j])
-				break;
+				break ;
 			if (s1[i] != set[j] && set[j + 1] == '\0')
 				len++;
 			j++;
@@ -31,17 +43,18 @@ char	*ft_strtrim(char const *s1, char const *set)
 	int		j;
 	int		n;
 
-	new_str	= malloc(ft_strtrimlen(s1, set));
+	new_str = malloc(ft_strtrimlen(s1, set));
 	i = 0;
 	n = 0;
-	if (!new_str) return (NULL);
+	if (!new_str)
+		return (NULL);
 	while (s1[i])
 	{
 		j = 0;
 		while (set[j])
 		{
 			if (s1[i] == set[j])
-				break;
+				break ;
 			if (s1[i] != set[j] && set[j + 1] == '\0')
 				new_str[n++] = s1[i];
 			j++;
@@ -53,16 +66,16 @@ char	*ft_strtrim(char const *s1, char const *set)
 
 // <---------------- test ----------------------->
 //
-int	main(void)
-{
-	char	*string	 = "__Strawberry fields forever___----";
-	char	*set	 = "_-";
-	char	*trimmed = ft_strtrim(string, set);
+// int	main(void)
+// {
+// 	char	*string	 = "__Strawberry fields forever___----";
+// 	char	*set	 = "_-";
+// 	char	*trimmed = ft_strtrim(string, set);
 
-	printf("%s\n", trimmed);
+// 	printf("%s\n", trimmed);
 
-	// FREE memory
-	free(trimmed);
+// 	// FREE memory
+// 	free(trimmed);
 
-	return (0);
-}
+// 	return (0);
+// }

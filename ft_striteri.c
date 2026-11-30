@@ -6,23 +6,20 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:11:49 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/25 19:13:49 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 17:40:17 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 static void	ft_to_upper(unsigned int index, char *c)
 {
 	(void)index;
-
 	if (*c >= 'a' && *c <= 'z')
 		*c = *c - 32;
 }
 
-void		ft_striteri(char *s, void (*f)(unsigned int, char*))
+void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 {
-	unsigned int	 i;
+	unsigned int	i;
 
 	i = 0;
 	while (s[i])
@@ -34,11 +31,11 @@ void		ft_striteri(char *s, void (*f)(unsigned int, char*))
 
 // <---------- test ------------->
 
-int	main(void)
-{
-	char	str[] = "hello world!";
+// int	main(void)
+// {
+// 	char	str[] = "hello world!";
 
-	ft_striteri(str, ft_to_upper);
-	printf("%s\n", str);
-	return (0);
-}
+// 	ft_striteri(str, ft_to_upper);
+// 	printf("%s\n", str);
+// 	return (0);
+// }
