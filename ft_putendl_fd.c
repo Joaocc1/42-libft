@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:14:45 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 18:35:46 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 20:41:30 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,5 +17,5 @@ void	ft_putendl_fd(char *s, int fd)
 	if (!s || !fd)
 		return ;
 	ft_putstr_fd(s, fd);
-	ft_putchar_fd('\n', 1);
+	ft_putchar_fd('\n', fd);
 }

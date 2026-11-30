@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 18:56:09 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:21:01 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 20:38:56 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,16 +14,16 @@
 
 char	*ft_strdup(const char *s)
 {
-	int		i;
-	int		slen;
-	char	*sdup;
+	size_t		i;
+	size_t		strlen;
+	char		*sdup;
 
 	i = 0;
-	slen = ft_strlen(s);
-	sdup = malloc(slen * sizeof(s));
+	strlen = ft_strlen(s);
+	sdup = malloc((strlen + 1) * sizeof(s));
 	if (!sdup)
 		return (NULL);
-	while (i < slen)
+	while (i < strlen)
 	{
 		sdup[i] = s[i];
 		i++;

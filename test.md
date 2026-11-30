@@ -1308,46 +1308,19 @@ Functional tests
        pointer, not NULL
  ✓ [4] Calloc(0, 5) returns a freeable        output allocated pointer (not NULL)
        pointer, not NULL
- ✖ [5] Calloc(SIZE_MAX / 2 + 2, 2), whose product wraps, returns NULL
-       Call:     ft_calloc(...)
-       Expected: NULL
-       Got:      allocated pointer (not NULL)
-       Scenario: calloc(SIZE_MAX / 2 + 2, 2), whose product wraps, returns NULL
-
- ✖ [6] Calloc(SIZE_MAX, SIZE_MAX), whose product wraps, returns NULL
-       Call:     ft_calloc(...)
-       Expected: NULL
-       Got:      allocated pointer (not NULL)
-       Scenario: calloc(SIZE_MAX, SIZE_MAX), whose product wraps, returns NULL
-
+ ✓ [5] Calloc(SIZE_MAX / 2 + 2, 2), whose     output NULL
+       product wraps, returns NULL
+ ✓ [6] Calloc(SIZE_MAX, SIZE_MAX), whose      output NULL
+       product wraps, returns NULL
 
 Boundary tests
- ✖ [7] Handles zero-sized requests and rejects size overflow
-       Call:     ft_calloc(...)
-       Expected: OK
-       Got:      
-                 [killed by signal 11]
-       Scenario: ft_calloc: handles zero-sized requests and rejects size overflow
-
- ✖ [8] Zeros every byte in larger allocations and returns freeable memory
-       Call:     ft_calloc(...)
-       Expected: OK
-       Got:      
-                 [killed by signal 11]
-       Scenario: ft_calloc: zeros every byte in larger allocations and returns freeable
-                 memory
-
+ ✓ [7] Handles zero-sized requests and rejects size overflow
+ ✓ [8] Zeros every byte in larger allocations and returns freeable memory
 
 Allocation failures
- ✖ [9] Allocation failure positions handled
-       Call:     ft_calloc(...)
-       Expected: OK
-       Got:      
-                 [killed by signal 11]
-       Scenario: each malloc failure returns NULL and frees all partial results
+ ✓ [9] Allocation failure positions handled
 
-
- FAIL  ft_calloc (4/9)
+ PASS  ft_calloc (9/9)
 
 --------------------------------------------------------------------------------------------
 
@@ -1360,12 +1333,7 @@ ft_strdup.c: OK!
 Executing: ft_strdup_test
 
 Functional tests
- ✖ [1] Ft_strdup of the empty string
-       Call:     ft_strdup('')
-       Expected: ''
-       Got:      '\nHEAP OVERFLOW: wrote past the end of a malloc'd block\n'
-       Scenario: ft_strdup of the empty string
-
+ ✓ [1] Ft_strdup of the empty string          output ''
  ✓ [2] String 'coucou'                        output 'coucou'
  ✓ [3] String 'sadfvbf'                       output 'sadfvbf'
  ✓ [4] Ft_strdup of a plain string            output 'hello world'
@@ -1376,15 +1344,7 @@ Functional tests
  ✓ [7] Ft_strdup of a 300-byte string         output 'xxxxxxxxxxxxxxxx...' (300 chars total)
 
 Boundary tests
- ✖ [8] 0 bytes at buffer start
-       Call:     ft_strdup(...)
-       Expected: OK
-       Got:      
-                 HEAP OVERFLOW: wrote past the end of a malloc'd block
-                 
-       Scenario: ft_strdup(0 bytes at buffer start): returns a separate copy that can be
-                 freed
-
+ ✓ [8] 0 bytes at buffer start                returns a separate copy that can be freed
  ✓ [9] 1 byte at buffer end                   returns a separate copy that can be freed
  ✓ [10] 7 bytes starting 1 byte into buffer   returns a separate copy that can be freed
  ✓ [11] 16 bytes at buffer end                returns a separate copy that can be freed
@@ -1413,7 +1373,7 @@ Boundary tests
 Allocation failures
  ✓ [25] Allocation failure positions handled
 
- FAIL  ft_strdup (23/25)
+ PASS  ft_strdup (25/25)
 
 --------------------------------------------------------------------------------------------
 
@@ -2646,42 +2606,18 @@ Functional tests
  ✓ [1] The empty string still emits the       output '\n'
        newline
  ✓ [2] A string followed by a newline         output 'hello\n'
- ✖ [3] Fd 2: the line on stderr, nothing on stdout
-       Call:     ft_putendl_fd(...)
-       Expected: '[]'
-       Got:      '[\n]'
-       Scenario: fd 2: the line on stderr, nothing on stdout
-
+ ✓ [3] Fd 2: the line on stderr, nothing on   output '' on stdout, 'hello\n' on stderr
+       stdout
  ✓ [4] Embedded control characters            output 'a\tb\n'
 
 Boundary tests
- ✖ [5] Writes a 0-byte string three times and a newline each time to the same file
-       Call:     ft_putendl_fd(...)
-       Expected: OK
-       Got:      
-                 
-                 
-                 bytes written to an arbitrary descriptor: length=0 offset=0 layout=0;
-                 expected 3, got 0
-       Scenario: ft_putendl_fd: writes a 0-byte string three times and a newline each time
-                 to the same file
-
- ✖ [6] Writes a 127-byte string three times and a newline each time to the same file
-       Call:     ft_putendl_fd(...)
-       Expected: OK
-       Got:      
-                 
-                 
-                 bytes written to an arbitrary descriptor: length=127 offset=0 layout=0;
-                 expected 384, got 381
-       Scenario: ft_putendl_fd: writes a 127-byte string three times and a newline each time
-                 to the same file
-
+ ✓ [5] Writes a 0-byte string three times and a newline each time to the same file
+ ✓ [6] Writes a 127-byte string three times and a newline each time to the same file
 
 NULL safety
  ✓ [7] NULL input                             no crash or hang
 
- FAIL  ft_putendl_fd (4/7)
+ PASS  ft_putendl_fd (7/7)
 
 --------------------------------------------------------------------------------------------
 
@@ -3070,15 +3006,15 @@ Result:      Makefile: OK, libft.h: OK, ft_isalpha: OK, ft_isdigit: OK, ft_isaln
              ft_isascii: OK, ft_isprint: OK, ft_strlen: OK, ft_memset: OK, ft_bzero: OK,
              ft_memcpy: OK, ft_memmove: OK, ft_strlcpy: OK, ft_strlcat: OK, ft_toupper: OK,
              ft_tolower: OK, ft_strchr: OK, ft_strrchr: OK, ft_strncmp: OK, ft_memchr: OK,
-             ft_memcmp: OK, ft_strnstr: OK, ft_atoi: OK, ft_calloc: KO, ft_strdup: KO,
+             ft_memcmp: OK, ft_strnstr: OK, ft_atoi: OK, ft_calloc: OK, ft_strdup: OK,
              ft_substr: KO, ft_strjoin: KO, ft_strtrim: KO, ft_split: KO, ft_itoa: KO,
              ft_strmapi: KO, ft_striteri: KO, ft_putchar_fd: OK, ft_putstr_fd: OK,
-             ft_putendl_fd: KO, ft_putnbr_fd: OK, ft_lstnew: OK, ft_lstadd_front: OK,
+             ft_putendl_fd: OK, ft_putnbr_fd: OK, ft_lstnew: OK, ft_lstadd_front: OK,
              ft_lstsize: OK, ft_lstlast: OK, ft_lstadd_back: OK, ft_lstdelone: OK,
              ft_lstclear: OK, ft_lstiter: OK, ft_lstmap: OK
-Final score: 51/100
+Final score: 55/100
 Status:      PASSED
 
-Test completed. Total elapsed time: 29.88s.
+Test completed. Total elapsed time: 32.32s.
 
    Claudenette is a test automation tool. Its score is not an official Moulinette grade.    

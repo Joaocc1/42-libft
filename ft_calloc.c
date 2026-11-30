@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 18:55:57 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:20:26 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 20:27:59 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,17 @@
 
 void	*ft_calloc(size_t n, size_t size)
 {
-	char	*ptr;
+	void	*ptr;
 
+	if (n == 0 || size == 0)
+		return (malloc(1));
+	if ((n * size) / n != size)
+		return (NULL);
 	ptr = malloc(n * size);
-	ft_bzero(ptr, n * size);
 	if (!ptr)
 		return (NULL);
-	else
-		return (ptr);
+	ft_bzero(ptr, n * size);
+	return (ptr);
 }
 
 // <---------- test -------------->
