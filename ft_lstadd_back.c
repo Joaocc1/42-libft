@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:27:29 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:28:11 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 19:57:43 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,8 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 {
 	t_list	*last;
 
+	if (!lst || !new)
+		return ;
 	if (!*lst)
 		*lst = new;
 	else

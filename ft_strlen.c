@@ -6,11 +6,13 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 18:03:41 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/16 16:34:31 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 18:11:18 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_strlen(const char *s)
+#include "libft.h"
+
+size_t	ft_strlen(const char *s)
 {
 	int	i;
 

@@ -6,20 +6,20 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:09:54 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:43:04 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 18:07:13 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static char	ft_to_upper(unsigned int index, char c)
-{
-	(void) index;
-	if (c >= 'a' && c <= 'z')
-		return (c - 32);
-	else
-		return (c);
-}
+// static char	ft_to_upper(unsigned int index, char c)
+// {
+// 	(void) index;
+// 	if (c >= 'a' && c <= 'z')
+// 		return (c - 32);
+// 	else
+// 		return (c);
+// }
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
@@ -27,6 +27,7 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	int		strlen;
 	int		i;
 
+	i = 0;
 	strlen = ft_strlen(s);
 	new_str = malloc(strlen * sizeof(char *) + 1);
 	if (!new_str)
@@ -41,6 +42,7 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 }
 
 // <---------- test ------------->
+// #include <stdio.h>
 
 // int	main(void)
 // {

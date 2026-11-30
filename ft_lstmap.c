@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:29:05 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:32:21 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 19:59:35 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,8 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	void	*tmp;
 
 	map_head = NULL;
+	if (!lst || !f || !del)
+		return (0);
 	while (lst)
 	{
 		tmp = f(lst->content);
@@ -35,15 +37,15 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	return (map_head);
 }
 
-static void	*ft_double(void *content)
-{
-	return ((void *)((size_t)content * 2));
-}
+// static void	*ft_double(void *content)
+// {
+// 	return ((void *)((size_t)content * 2));
+// }
 
-static void	ft_delcontent(void *content)
-{
-	printf("Content cleared: %zu\n", (size_t)content);
-}
+// static void	ft_delcontent(void *content)
+// {
+// 	printf("Content cleared: %zu\n", (size_t)content);
+// }
 
 // int	main(void)
 // {

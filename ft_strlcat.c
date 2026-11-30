@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 18:53:10 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:18:18 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/11/30 19:45:47 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,50 +14,56 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	size_t	dst_len;
-	size_t	src_len;
 	size_t	i;
+	size_t	j;
 
-	dst_len = ft_strlen(dst);
-	src_len = ft_strlen(src);
 	i = 0;
-	if (size <= dst_len)
-		return (size + src_len);
-	while (src[i] && dst_len + i < size - 1)
-	{
-		dst[dst_len + i] = src[i];
+	j = 0;
+	while (i < size && dst[i])
 		i++;
+	if (size == i)
+		return (size + ft_strlen(src));
+	while (src[j] && (i + j) < (size - 1))
+	{
+		dst[i + j] = src[j];
+		j++;
 	}
-	dst[dst_len + i] = '\0';
-	return (dst_len + src_len);
+	dst[i + j] = '\0';
+	return (i + ft_strlen(src));
 }
 
 // <------------ Testing --------------------------->
 // #include <string.h>
+// #include <stdio.h>
 // int	main(void)
 // {
 // 	char	str[10] = "abc";
-//
+
 // 	printf("---------\n");
 // 	printf("%zu\n", ft_strlcat(str, "defgh", 0));   // expect 5, str stays "abc"
 // 	printf("%s\n", str);
-//
+
 // 	strcpy(str, "abc");
 // 	printf("---------\n");
 // 	printf("%zu\n", ft_strlcat(str, "defgh", 3));   // expect 8, str stays "abc"
 // 	printf("%s\n", str);
-//
+
 // 	strcpy(str, "abc");
 // 	printf("---------\n");
 // 	printf("%zu\n", ft_strlcat(str, "defgh", 10));// expect 8, str is "abcdefgh"
 // 	printf("%s\n", str);
-//
+
 // 	strcpy(str, "abc");
 // 	printf("---------\n");
 // 	printf("%zu\n", ft_strlcat(str, "defghijkl", 10));  // expect 12
 // 	printf("%s\n", str);
-//
+
+// 	strcpy(str, "abc");
 // 	printf("---------\n");
-//
+// 	printf("%zu\n", ft_strlcat(str, "defghijklgdfgfdgfdg", 15));
+// 	printf("%s\n", str);
+
+// 	printf("---------\n");
+
 // 	return (0);
 // }
