@@ -27,11 +27,13 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	int		strlen;
 	int		i;
 
-	i = 0;
+	if (!s || !f)
+		return (NULL);
 	strlen = ft_strlen(s);
 	new_str = malloc(strlen * sizeof(char *) + 1);
 	if (!new_str)
 		return (NULL);
+	i = 0;
 	while (s[i])
 	{
 		new_str[i] = f(i, s[i]);
