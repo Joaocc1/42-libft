@@ -61,21 +61,22 @@ char	*ft_strtrim(char const *s1, char const *set)
 		}
 		i++;
 	}
+	new_str[n] = '\0';
 	return (new_str);
 }
 
 // <---------------- test ----------------------->
-//
-// int	main(void)
-// {
-// 	char	*string	 = "__Strawberry fields forever___----";
-// 	char	*set	 = "_-";
-// 	char	*trimmed = ft_strtrim(string, set);
+#include <stdio.h>
+int	main(void)
+{
+	char	*string	 = "__Strawberry fields forever___----";
+	char	*set	 = "_-";
+	char	*trimmed = ft_strtrim(string, set);
 
-// 	printf("%s\n", trimmed);
+	printf("%s$\n", trimmed);
 
-// 	// FREE memory
-// 	free(trimmed);
+	// FREE memory
+	free(trimmed);
 
-// 	return (0);
-// }
+	return (0);
+}

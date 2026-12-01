@@ -14,12 +14,14 @@
 
 char	*ft_strjoin(const char *s1, const char *s2)
 {
-	int		s1_len;
-	int		s2_len;
-	int		i;
-	int		j;
+	size_t	s1_len;
+	size_t	s2_len;
+	size_t	i;
+	size_t	j;
 	char	*new_str;
 
+	if (!s1 || !s2)
+		return (NULL);
 	s1_len = ft_strlen(s1);
 	s2_len = ft_strlen(s2);
 	i = 0;
@@ -37,14 +39,15 @@ char	*ft_strjoin(const char *s1, const char *s2)
 }
 
 // <------------- test --------------->
-//
+// #include <stdio.h>
 // int main(void)
 // {
-// 	char	*str1 = "Hello ";
+// 	// char	*str1 = "Hello ";
 // 	char	*str2 = "World";
-// 	char	*strjoined = ft_strjoin(str1, str2);
-
-// 	printf("%s\n", strjoined);
+// 	// char	*strjoined = ft_strjoin(str1, str2);
+// 	char	*strjoined = ft_strjoin(NULL, str2);
+//
+// 	printf("%p\n", strjoined);
 // 	free(strjoined);
 // 	return (0);
 // }
