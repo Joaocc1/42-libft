@@ -22,7 +22,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	while (i < n)
 	{
 		if ((unsigned char)c == ptr[i])
-			return ((char *)&s[i]);
+			return ((void *)&ptr[i]);
 		i++;
 	}
 	return (NULL);
@@ -34,9 +34,9 @@ void	*ft_memchr(const void *s, int c, size_t n)
 // int	main(void)
 // {
 // 	char	*str = "Hello world";
-
-// 	printf("%p\n", ft_memchr(str , 'l', 6));
-// 	printf("%s\n", (char *)ft_memchr(str , 'l', 6));
-
+//
+// 	printf("%p\n", ft_memchr(str, 'l', 6));
+// 	printf("%s\n", (char *)ft_memchr(str, 'l', 6));
+//
 // 	return (0);
 // }
