@@ -80,7 +80,7 @@ char	**ft_split(char const *s, char c)
 {
 	char	**arr;
 
-	arr = malloc(ft_count_strs(s, c) * sizeof(char *));
+	arr = malloc(ft_count_strs(s, c) * sizeof(char *) + 1);
 	if (!arr)
 		return (NULL);
 	else
@@ -89,13 +89,14 @@ char	**ft_split(char const *s, char c)
 }
 
 // <----------- test -------------------->
+// #include <stdio.h>
 // int	main(void)
 // {
 // 	char	*string = "-Blueberries-Apples----Bananas-----Oranges------";
 // 	// char	*string2 = "|Apples|Bananas|Oranges|";
 // 	char	del		= '-';
 // 	char	**arr;
-
+//
 // 	arr = ft_split(string, del);
 // 	for (int i = 0; i < ft_count_strs(string, del); i++)
 // 	{
