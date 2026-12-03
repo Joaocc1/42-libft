@@ -11,80 +11,103 @@
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stddef.h>
+
+static void	ft_free(char **str, int i)
+{
+	while (i >= 0)
+	{
+		free(str[i]);
+		i--;
+	}
+	free(str);
+}
 
 static int	ft_count_strs(char const *s, char c)
 {
 	int	i;
-	int	str_counter;
-	int	flag;
+	int	count;
 
 	i = 0;
-	str_counter = 0;
-	flag = 0;
+	count = 0;
 	while (s[i])
 	{
-		if (s[i] != c && flag == 0)
+		while (s[i] && s[i] == c)
+			i++;
+		if (s[i])
 		{
-			str_counter++;
-			flag = 1;
+			count++;
+			while (s[i] && s[i] != c)
+				i++;
 		}
-		if (s[i] == c && flag == 1)
-			flag = 0;
-		i++;
 	}
-	return (str_counter);
+	return (count);
 }
 
-static char	*ft_makestr(const char *s, int index, int size)
+static char	*ft_make_str(const char *s, char c)
 {
 	char	*str;
-	char	*ptr;
+	int		len;
+	int		i;
 
-	ptr = (char *)(s + index);
-	str = malloc(size * sizeof(char *));
+	len = 0;
+	i = 0;
+	while (s[len] && s[len] != c)
+		len++;
+	str = malloc((len + 1) * sizeof(char));
 	if (!str)
 		return (NULL);
-	ft_strlcpy(str, ptr, size);
+	while (i < len)
+	{
+		str[i] = s[i];
+		i++;
+	}
+	str[i] = '\0';
 	return (str);
 }
 
-static void	ft_fillarr(char const *s, char **arr, char c)
+static int	ft_fill_arr(char const *s, char **arr, char c)
 {
-	int		i;
-	int		j;
-	int		str_start;
+	int	i;
+	int	j;
 
 	i = 0;
 	j = 0;
-	str_start = -1;
 	while (s[i])
 	{
-		while (s[i] && s[i] != c)
-		{
-			if (str_start == -1)
-				str_start = i;
+		while (s[i] && s[i] == c)
 			i++;
-		}
-		if (str_start != -1)
-		{
-			arr[j] = ft_makestr(s, str_start, (i + 1) - str_start);
-			j++;
-			str_start = -1;
-		}
 		if (s[i])
-			i++;
+		{
+			arr[j] = ft_make_str(s + i, c);
+			if (!arr[j])
+				return (j);
+			j++;
+			while (s[i] && s[i] != c)
+				i++;
+		}
 	}
+	arr[j] = NULL;
+	return (-1);
 }
 
 char	**ft_split(char const *s, char c)
 {
 	char	**arr;
+	int		result;
 
-	arr = malloc(ft_count_strs(s, c) * sizeof(char *) + 1);
+	result = -1;
+	if (!s)
+		return (NULL);
+	arr = malloc((ft_count_strs(s, c) + 1) * sizeof(char *));
 	if (!arr)
 		return (NULL);
-	else
-		ft_fillarr(s, arr, c);
+	result = ft_fill_arr(s, arr, c);
+	if (result != -1)
+	{
+		ft_free(arr, result);
+		return (NULL);
+	}
 	return (arr);
 }
 
