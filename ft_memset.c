@@ -33,10 +33,10 @@ void	*ft_memset(void *s, int c, size_t n)
 // 	char	numbers[5];
 
 // 	i = 0;
-// 	ft_memset(numbers, 0xFF, sizeof(numbers));
+// 	ft_memset(numbers, 0, sizeof(numbers));
 // 	while (i < sizeof(numbers) / sizeof(numbers[0]))
 // 	{
-// 		printf("%08x ", numbers[i]);
+// 		printf("%d ", numbers[i]);
 // 		i++;
 // 	}
 // 	printf("\n");
