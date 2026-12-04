@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 18:54:29 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:19:21 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:58:46 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,3 +28,12 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 }
 
 // <------------- testing ---------------->
+// #include <stdio.h>
+// int	main(void)
+// {
+// 	char	*str1 = "Hello world";
+// 	char	*str2 = "Hello World";
+
+// 	printf("%d", ft_strncmp(str1, str2, 11));
+// 	return (0);
+// }

@@ -6,11 +6,11 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:12:35 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:33:15 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:42:00 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <unistd.h>
+#include "libft.h"
 
 void	ft_putchar_fd(char c, int fd)
 {

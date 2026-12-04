@@ -6,12 +6,11 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:29:59 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:36:59 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:44:03 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stddef.h>
 
 static void	ft_free(char **str, int i)
 {

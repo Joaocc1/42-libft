@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:08:50 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:11:56 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:38:40 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,7 @@ static size_t	len(int n)
 	return (counter);
 }
 
-void	ft_write_str(char *ptr, long n, size_t size)
+static void	ft_write_str(char *ptr, long n, size_t size)
 {
 	size_t	len;
 
