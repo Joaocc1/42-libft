@@ -37,30 +37,6 @@ char	*ft_substr(const char *s, unsigned int start, size_t len)
 	return (sub_string);
 }
 
-// char	*ft_substr(char const *s, unsigned int start, size_t len)
-// {
-// 	char	*sub;
-// 	size_t	alloc_size;
-// 	char	*str_to_cpy;
-//
-// 	if (!s)
-// 		return (NULL);
-// 	str_to_cpy = (char *)s + start;
-// 	if (ft_strlen(s) < start)
-// 	{
-// 		alloc_size = 1;
-// 		str_to_cpy = "";
-// 	}
-// 	else
-// 		alloc_size = ft_strlen(s + start) + 1;
-// 	if (alloc_size > len)
-// 		alloc_size = len + 1;
-// 	sub = ft_calloc(alloc_size, sizeof(char));
-// 	if (!sub)
-// 		return (NULL);
-// 	ft_strlcpy(sub, str_to_cpy, alloc_size);
-// 	return (sub);
-// }
 // <------------ test ------------>
 // #include <stdio.h>
 // int main(void)
