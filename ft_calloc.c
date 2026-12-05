@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 18:55:57 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 20:27:59 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/05 16:52:20 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,7 @@ void	*ft_calloc(size_t n, size_t size)
 {
 	void	*ptr;
 
+	// check overflow here
 	if (n == 0 || size == 0)
 		return (malloc(1));
 	if ((n * size) / n != size)
