@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 16:33:03 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/16 16:35:11 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/06 17:20:17 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,10 +32,10 @@ void	ft_bzero(void *s, size_t n)
 // int	main(void)
 // {
 // 	size_t	i;
-// 	char	numbers[5];
-//
+// 	char	numbers[5] = "Hello";
+
 // 	i = 0;
-// 	ft_bzero(NULL, sizeof(numbers));
+// 	ft_bzero(numbers, sizeof(numbers));
 // 	while (i < sizeof(numbers) / sizeof(numbers[0]))
 // 	{
 // 		printf("%d", numbers[i]);

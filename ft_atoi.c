@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 18:55:22 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/30 17:11:33 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/06 17:24:20 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,9 +42,10 @@ int	ft_atoi(const char *nptr)
 //
 // #include <stdlib.h>
 // #include <stdio.h>
-//
+// 
 // int	main(void)
 // {
+// 	printf("NULL: %d\n", ft_atoi(NULL));						
 // 	printf("1: %d\n", ft_atoi("1"));						// return 1
 // 	printf("123: %d\n", ft_atoi("123"));					// return 123
 // 	printf("-1: %d\n", ft_atoi("-1"));						// return -1
@@ -65,6 +66,6 @@ int	ft_atoi(const char *nptr)
 // 	printf("-2147483648: %d\n", atoi("-2147483648"));
 // 	printf("2147483647: %d\n", ft_atoi("2147483647"));
 // 	printf("2147483647: %d\n", atoi("2147483647"));
-//
+// 
 // 	return (0);
 // }

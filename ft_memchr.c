@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 18:54:42 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/16 17:33:42 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/06 17:23:14 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,10 +33,11 @@ void	*ft_memchr(const void *s, int c, size_t n)
 // #include <stdio.h>
 // int	main(void)
 // {
-// 	char	*str = "Hello world";
-//
+// 	// char	*str = "Hello world";
+// 	char	*str = NULL;
+
 // 	printf("%p\n", ft_memchr(str, 'l', 6));
 // 	printf("%s\n", (char *)ft_memchr(str, 'l', 6));
-//
+
 // 	return (0);
 // }

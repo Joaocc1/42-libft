@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 15:56:48 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/11/16 17:34:48 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/06 17:11:33 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,7 +47,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 // int	main(void)
 // {
 // 	char	buf[] = "ABCDEF";
-//
+
 // 	ft_memmove(buf + 2, buf, 4);
 // 	// ft_memmove(buf, buf, 6);
 // 	// ft_memmove(buf, buf + 1, 0);
