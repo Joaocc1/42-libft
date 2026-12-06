@@ -12,25 +12,16 @@
 
 #include "libft.h"
 
-// static char	ft_to_upper(unsigned int index, char c)
-// {
-// 	(void) index;
-// 	if (c >= 'a' && c <= 'z')
-// 		return (c - 32);
-// 	else
-// 		return (c);
-// }
-
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	char	*new_str;
-	int		strlen;
-	int		i;
+	char			*new_str;
+	size_t			len;
+	unsigned int	i;
 
 	if (!s || !f)
 		return (NULL);
-	strlen = ft_strlen(s);
-	new_str = malloc(strlen * sizeof(char *) + 1);
+	len = ft_strlen(s);
+	new_str = malloc((len + 1) * sizeof(char));
 	if (!new_str)
 		return (NULL);
 	i = 0;
@@ -45,12 +36,18 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 
 // <---------- test ------------->
 // #include <stdio.h>
-
+// static char	ft_to_upper(unsigned int index, char c)
+// {
+// 	(void) index;
+// 	if (c >= 'a' && c <= 'z')
+// 		return (c - 32);
+// 	else
+// 		return (c);
+// }
 // int	main(void)
 // {
 // 	char	*str = "hello world!";
 // 	char	*strmapped;
-
 // 	strmapped = ft_strmapi(str, ft_to_upper);
 // 	printf("%s\n%s\n", str, strmapped);
 // 	// FREE memory

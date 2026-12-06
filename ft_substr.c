@@ -20,17 +20,19 @@ char	*ft_substr(const char *s, unsigned int start, size_t len)
 
 	if (!s)
 		return (NULL);
-	sub_start = (char *)s + start;
 	if (start >= ft_strlen(s))
 	{
 		sub_string_len = 1;
 		sub_start = "";
 	}
 	else
+	{
 		sub_string_len = ft_strlen(s + start) + 1;
+		sub_start = (char *)s + start;
+	}
 	if (sub_string_len > len)
 		sub_string_len = len + 1;
-	sub_string = malloc((sub_string_len) * sizeof(char));
+	sub_string = malloc(sub_string_len * sizeof(char));
 	if (!sub_string)
 		return (NULL);
 	ft_strlcpy(sub_string, sub_start, sub_string_len);

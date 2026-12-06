@@ -38,32 +38,36 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 // int	main(void)
 // {
 // 	char	str[10] = "abc";
-
+//
+// 	printf("---------\n");
+// 	printf("%zu\n", ft_strlcat(str, "defgh", 4));   // expect 8, str stays "abc"
+// 	printf("%s\n", str);
+//
 // 	printf("---------\n");
 // 	printf("%zu\n", ft_strlcat(str, "defgh", 0));   // expect 5, str stays "abc"
 // 	printf("%s\n", str);
-
+//
 // 	strcpy(str, "abc");
 // 	printf("---------\n");
 // 	printf("%zu\n", ft_strlcat(str, "defgh", 3));   // expect 8, str stays "abc"
 // 	printf("%s\n", str);
-
+//
 // 	strcpy(str, "abc");
 // 	printf("---------\n");
 // 	printf("%zu\n", ft_strlcat(str, "defgh", 10));// expect 8, str is "abcdefgh"
 // 	printf("%s\n", str);
-
+//
 // 	strcpy(str, "abc");
 // 	printf("---------\n");
 // 	printf("%zu\n", ft_strlcat(str, "defghijkl", 10));  // expect 12
 // 	printf("%s\n", str);
-
+//
 // 	strcpy(str, "abc");
 // 	printf("---------\n");
 // 	printf("%zu\n", ft_strlcat(str, "defghijklgdfgfdgfdg", 15));
 // 	printf("%s\n", str);
-
+//
 // 	printf("---------\n");
-
+//
 // 	return (0);
 // }

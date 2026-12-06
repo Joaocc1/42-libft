@@ -15,15 +15,15 @@
 char	*ft_strdup(const char *s)
 {
 	size_t		i;
-	size_t		strlen;
+	size_t		len;
 	char		*sdup;
 
 	i = 0;
-	strlen = ft_strlen(s);
-	sdup = malloc((strlen + 1) * sizeof(char));
+	len = ft_strlen(s);
+	sdup = malloc((len + 1) * sizeof(char));
 	if (!sdup)
 		return (NULL);
-	while (i < strlen)
+	while (i < len)
 	{
 		sdup[i] = s[i];
 		i++;
@@ -33,14 +33,13 @@ char	*ft_strdup(const char *s)
 }
 
 // <--------- test ----------->
-//
+// #include <stdio.h>
 // int	main(void)
 // {
 // 	char	*str = "Hello World";
 // 	char	*dup_str = ft_strdup(str);
-
 // 	printf("%s\n", dup_str);
-
+//
 // 	// ALWAYS FREE dynamically allocated memory
 // 	free(dup_str);
 // 	return (0);

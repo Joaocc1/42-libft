@@ -29,7 +29,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	t_str = malloc((end - start) + 2);
 	if (!t_str)
 		return (NULL);
-	ft_strlcpy(t_str, (void *)s1 + start, (end - start) + 2);
+	ft_strlcpy(t_str, s1 + start, (end - start) + 2);
 	return (t_str);
 }
 

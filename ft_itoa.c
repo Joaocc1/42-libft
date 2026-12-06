@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-static size_t	len(int n)
+static size_t	ft_get_len(int n)
 {
 	size_t	counter;
 	long	nb;
@@ -40,10 +40,7 @@ static void	ft_write_str(char *ptr, long n, size_t size)
 
 	len = size;
 	if (n == 0)
-	{
 		ptr[0] = '0';
-		len = 1;
-	}
 	else
 	{
 		if (n < 0)
@@ -63,15 +60,15 @@ static void	ft_write_str(char *ptr, long n, size_t size)
 char	*ft_itoa(int n)
 {
 	long	nb;
-	size_t	strlen;
+	size_t	numlen;
 	char	*str;
 
 	nb = n;
-	strlen = len(n);
-	str = malloc(strlen * sizeof(char) + 1);
+	numlen = ft_get_len(n);
+	str = malloc((numlen + 1) * sizeof(char));
 	if (!str)
 		return (NULL);
-	ft_write_str(str, nb, strlen);
+	ft_write_str(str, nb, numlen);
 	return (str);
 }
 

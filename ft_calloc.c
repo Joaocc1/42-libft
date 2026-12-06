@@ -16,7 +16,6 @@ void	*ft_calloc(size_t n, size_t size)
 {
 	void	*ptr;
 
-	// check overflow here
 	if (n == 0 || size == 0)
 		return (malloc(1));
 	if ((n * size) / n != size)

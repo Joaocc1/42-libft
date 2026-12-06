@@ -13,7 +13,7 @@
 #include "libft.h"
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
-	{
+{
 	unsigned char		*dest_ptr;
 	const unsigned char	*src_ptr;
 	size_t				i;
@@ -41,12 +41,15 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	return (dest);
 }
 
-//int	main(void)
-//{
-//	char	buf[] = "ABCDEF";
+// <---------------- test ------------------->
+// #include <stdio.h>
+// #include <string.h>
+// int	main(void)
+// {
+// 	char	buf[] = "ABCDEF";
 //
-//	ft_memmove(buf + 2, buf, 4);
-//	// ft_memmove(buf, buf, 6);
-//	// ft_memmove(buf, buf + 1, 0);
-//	printf("%s\n", buf);
-//}
+// 	ft_memmove(buf + 2, buf, 4);
+// 	// ft_memmove(buf, buf, 6);
+// 	// ft_memmove(buf, buf + 1, 0);
+// 	printf("%s\n", buf);
+// }

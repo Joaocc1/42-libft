@@ -124,6 +124,11 @@ char	**ft_split(char const *s, char c)
 // 	{
 // 		printf("%s\n", arr[i]);
 // 	}
-// 	free (arr);
+//
+// 	// FREE memory
+// 	for (int i = 0; arr[i]; i++)
+// 		free(arr[i]);
+// 	free(arr);
+//
 // 	return (0);
 // }

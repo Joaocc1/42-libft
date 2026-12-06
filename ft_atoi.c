@@ -23,7 +23,7 @@ int	ft_atoi(const char *nptr)
 	sign = 1;
 	while ((nptr[i] >= 9 && nptr[i] <= 13) || nptr[i] == 32)
 		i++;
-	while (nptr[i] == '+' && (nptr[i + 1] >= '0' && nptr[i] <= '9'))
+	while (nptr[i] == '+' && (nptr[i + 1] >= '0' && nptr[i + 1] <= '9'))
 		i++;
 	while (nptr[i] == '-' && sign == 1)
 	{
@@ -42,7 +42,7 @@ int	ft_atoi(const char *nptr)
 //
 // #include <stdlib.h>
 // #include <stdio.h>
-
+//
 // int	main(void)
 // {
 // 	printf("1: %d\n", ft_atoi("1"));						// return 1
@@ -61,6 +61,10 @@ int	ft_atoi(const char *nptr)
 // 	printf("42,99: %d\n", ft_atoi("42,99"));				// return 42
 // 	printf("42.99: %d\n", ft_atoi("42.99"));				// return 42
 // 	printf("0042: %d\n", ft_atoi("0042"));					// return 42
-
+// 	printf("-2147483648: %d\n", ft_atoi("-2147483648"));
+// 	printf("-2147483648: %d\n", atoi("-2147483648"));
+// 	printf("2147483647: %d\n", ft_atoi("2147483647"));
+// 	printf("2147483647: %d\n", atoi("2147483647"));
+//
 // 	return (0);
 // }

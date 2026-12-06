@@ -26,13 +26,16 @@ void	ft_bzero(void *s, size_t n)
 	}
 }
 
+// <----------------- test ------------------->
+// #include <stdio.h>
+// #include <strings.h>
 // int	main(void)
 // {
 // 	size_t	i;
 // 	char	numbers[5];
-
+//
 // 	i = 0;
-// 	ft_bzero(numbers, sizeof(numbers));
+// 	ft_bzero(NULL, sizeof(numbers));
 // 	while (i < sizeof(numbers) / sizeof(numbers[0]))
 // 	{
 // 		printf("%d", numbers[i]);
