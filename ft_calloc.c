@@ -29,29 +29,29 @@ void	*ft_calloc(size_t n, size_t size)
 }
 
 // <---------- test -------------->
-
+// #include <stdio.h>
 // int	main(void)
 // {
 // 	int	*using_calloc;
 // 	int	*using_ft_calloc;
-
-// 	using_calloc = calloc(5, sizeof(int));
-// 	using_ft_calloc = ft_calloc(5, sizeof(int));
-
+//
+// 	using_calloc = calloc(5, 2147483647);
+// 	using_ft_calloc = ft_calloc(5, 2147483647);
+//
 // 	printf("Using calloc: ");
 // 	for (int i = 0; i < 5; i++)
 // 	{
 // 		printf("%d ", using_calloc[i]);
 // 	}
 // 	printf("\n");
-
+//
 // 	printf("Using ft_calloc: ");
 // 	for (int i = 0; i < 5; i++)
 // 	{
 // 		printf("%d ", using_ft_calloc[i]);
 // 	}
 // 	printf("\n");
-
+//
 // 	// ALWAYS FREE dynamically allocated memory
 // 	free(using_calloc);
 // 	free(using_ft_calloc);
