@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 18:11:06 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/12/04 18:36:42 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:12:50 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,7 @@
 
 # include <stdlib.h>
 # include <unistd.h>
+# include <stdint.h>
 
 int				ft_isalpha(int c);
 int				ft_isdigit(int c);
@@ -38,7 +39,7 @@ void			*ft_memchr(const void *s, int c, size_t n);
 int				ft_memcmp(const void *s1, const void *s2, size_t n);
 char			*ft_strnstr(const char *big, const char *little, size_t len);
 int				ft_atoi(const char *nptr);
-void			*ft_calloc(size_t n, size_t size);
+void			*ft_calloc(size_t nmemb, size_t size);
 char			*ft_strdup(const char *s);
 
 char			*ft_substr(const char *s, unsigned int start, size_t len);
