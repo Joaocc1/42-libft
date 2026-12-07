@@ -6,7 +6,7 @@
 /*   By: jpires-c <jpires-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 18:54:17 by jpires-c          #+#    #+#             */
-/*   Updated: 2026/12/06 17:18:16 by jpires-c         ###   ########.fr       */
+/*   Updated: 2026/12/07 12:41:39 by jpires-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 char	*ft_strrchr(const char *s, int c)
 {
 	size_t	i;
-
+	
 	i = ft_strlen(s) + 1;
 	while (i != 0)
 	{
