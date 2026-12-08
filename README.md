@@ -119,7 +119,7 @@ make re
 ```c
 #include "libft.h"
 ```
-> Make sure you have libft.h and libft.a at the root the project you're using it, then compile with the following command:
+> Make sure you have libft.h and libft.a at the root of the project you're using it, then compile with the following command:
 ```bash
 cc -Wall -Wextra -Werror <file.c> libft.a
 ```
