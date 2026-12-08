@@ -39,10 +39,10 @@ int	ft_atoi(const char *nptr)
 }
 
 // </----------- test ----------/>
-
+//
 // #include <stdlib.h>
 // #include <stdio.h>
-
+//
 // int	main(void)
 // {
 // 	printf("1: %d\n", ft_atoi("1"));						// return 1
@@ -53,6 +53,7 @@ int	ft_atoi(const char *nptr)
 // 	printf("+-1: %d\n", ft_atoi("+-1"));					// return 0
 // 	printf("-+1: %d\n", ft_atoi("-+1"));					// return 0
 // 	printf("+1: %d\n", ft_atoi("+1"));						// return 1
+// 	printf("++1: %d\n", ft_atoi("++1"));						// return 0
 // 	printf("+ 1: %d\n", ft_atoi("+ 1"));					// return 0
 // 	printf("+ -1: %d\n", ft_atoi("+ -1"));					// return 0
 // 	printf("54fgd45fgdf: %d\n", ft_atoi("54fgd45fgdf"));	// return 54
@@ -69,6 +70,6 @@ int	ft_atoi(const char *nptr)
 // 	printf("2147483647: %d\n", atoi("2147483647"));			// 2147483647
 // 	printf("2147483648: %d\n", ft_atoi("2147483648"));      // -2147483648
 // 	printf("2147483648: %d\n", atoi("2147483648"));			// -2147483648
-
+//
 // 	return (0);
 // }

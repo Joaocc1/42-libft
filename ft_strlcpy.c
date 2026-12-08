@@ -31,16 +31,18 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t dsize)
 	return (src_len);
 }
 
+// #include <stdio.h>
+// #include <string.h>
 // int	main(void)
 // {
 // 	char dst[5];
-// 
-// 	ft_strlcpy(dst, "abc", 5);
-// 	ft_strlcpy(dst, NULL, 5);
-// 	ft_strlcpy(dst, "abcd", 5);
-// 	ft_strlcpy(dst, "abcdefgh", 5);
-// 	ft_strlcpy(dst, "abc", 1);
-// 	ft_strlcpy(dst, "abc", 0); 
+//
+// 	// ft_strlcpy(dst, "abc", 5);
+// 	// ft_strlcpy(dst, NULL, 5);
+// 	// ft_strlcpy(dst, "abcd", 5);
+// 	// ft_strlcpy(dst, "abcdefgh", 5);
+// 	// ft_strlcpy(dst, "abc", 1);
+// 	// ft_strlcpy(dst, "abc", 0);
 // 	printf("%s\n", dst);
 // 	return (0);
 // }

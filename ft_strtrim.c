@@ -24,12 +24,12 @@ char	*ft_strtrim(char const *s1, char const *set)
 	while (s1[start] && ft_strchr(set, s1[start]))
 		start++;
 	end = ft_strlen(s1);
-	while (end > start && ft_strchr(set, s1[end]))
+	while (end > start && ft_strchr(set, s1[end - 1]))
 		end--;
-	t_str = malloc((end - start) + 2);
+	t_str = malloc((end - start) + 1);
 	if (!t_str)
 		return (NULL);
-	ft_strlcpy(t_str, s1 + start, (end - start) + 2);
+	ft_strlcpy(t_str, s1 + start, (end - start) + 1);
 	return (t_str);
 }
 
